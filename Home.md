@@ -1,6 +1,12 @@
 Welcome to the 2893593-evidencia wiki!
 
-Para acceder a la aplicación, se debe ir a la ruta /login del proyecto.
+## Motivo de la aplicación
+
+Esta es una aplicación hecha como evidencia de la clase de Computación Avanzada en Java.
+
+# Guía
+
+**Para acceder a la aplicación, se debe ir a la ruta /login del proyecto.**
 
 Así mismo, esto es solo el front end, por lo que no hay funcionalidad en el servidor.
 En la primer página, se debe iniciar sesión con el usuario y contraseña de elección. 
